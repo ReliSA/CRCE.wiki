@@ -6,6 +6,11 @@ The old wiki is at [Assembla.com project page](https://app.assembla.com/spaces/c
 
 ## CRCE Modules
 
+Core
+
+* [WebUI v2 (Vaadin based)](WebUI-v2-(Vaadin))
+
+Experimental / research oriented
+
 * [Web Services indexer](WS-indexer)
 * [REST implementation indexer](REST-impl-indexer)
-* [WebUI v2 (Vaadin based)](WebUI-v2-(Vaadin))
