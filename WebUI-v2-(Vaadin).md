@@ -5,3 +5,6 @@ short description
 ## Build notes
 
 ## Usage
+
+## Author
+
