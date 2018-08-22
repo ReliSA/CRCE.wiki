@@ -1,4 +1,4 @@
-## New graphical user environment module for CRCE `crce-webui-v2`
+## New GUI module for CRCE `crce-webui-v2`
 ### User documentation
 The following chapters describe the recommended assembly procedure, installation of the application, and a complete user guide.
 
