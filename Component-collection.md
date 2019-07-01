@@ -1,3 +1,11 @@
-# Manage component sets 
 ### Module `crce-component-collection`
-About module...
+
+## Dependencies and Technologies Used
+
+## Build notes
+
+## Usage
+
+## Author
+
+Roman Pesek, 2019
