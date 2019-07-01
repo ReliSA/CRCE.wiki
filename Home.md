@@ -14,4 +14,4 @@ Experimental / research oriented
 
 * [Web Services indexer](WS-indexer)
 * [REST implementation indexer](REST-impl-indexer)
-* [Component collection](component collection)
+* [Component collection](Component-collection)
