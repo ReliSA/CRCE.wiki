@@ -1,0 +1,3 @@
+# Manage component sets 
+### Module `crce-component-collection`
+About module...
