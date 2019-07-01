@@ -3,6 +3,6 @@ The functionality includes a module `crce-component-collection`. Management and 
 ## Build notes
 Compiling a component is possible as part of building a CRCE application - see module list in `crce-modules-reactor`.
 ## Usage
-Module functionality allows you to manage a set of artifacts as a whole. The module contains two documented interfaces: `CollectionServiceApi` and `ExportCollectionServiceApi`. The current lifecycle management functions are: create a new collection, edit, copy, delete. The function also allows you to export a set of artifacts, including their metadata in XML format, to archive ZIP. If the artifact report is defined by their names, the corresponding compatible version will supply the CRCE repository.
+Module functionality allows you to manage a set of artifacts as a whole. The module contains two documented interfaces: `CollectionServiceApi` and `ExportCollectionServiceApi`. The current lifecycle management functions are: create a new collection, edit, copy, delete. The function also allows you to export a set of artifacts, including their metadata in XML format, to archive ZIP. If the artifact report is defined by their names, the corresponding compatible version will supply the CRCE repository. Currently, this ability is not fully functional. This is a continuation of the CRCE functionality. Currently, the module function provides the largest or smallest available version of a given artifact in the Store, according to user settings.
 ## Author
 Roman Pesek, 2019
