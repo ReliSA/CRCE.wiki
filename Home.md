@@ -4,6 +4,10 @@ Component Repository with Compatibility Evaluation is a research project by the 
 
 The old wiki is at [Assembla.com project page](https://app.assembla.com/spaces/crce/wiki).
 
+## The Architecture of CRCE
+
+TODO [CRCE Architecture](Architecture) page
+
 ## CRCE Modules
 
 Core
