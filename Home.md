@@ -22,5 +22,7 @@ Experimental / research oriented
 
 ## Java 11
 Tested on OpenJDK 11.0.4
+
 TODO: describe why it's necessary to edit manifests of some bundles in order for CRCE to run with Java 11
+
 TODO: describe why the `pax:run` can't be used anymore for running CRCE
