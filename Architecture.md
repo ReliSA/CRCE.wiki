@@ -8,7 +8,7 @@ todo: arch picture
 
 ## Project structure
 
-todo: updated project structure
+![Project structure diagram](https://i.imgur.com/xbNTq4V.png)
 
 `/` (cz.zcu.kiv.crce:crce-reactor)
 
