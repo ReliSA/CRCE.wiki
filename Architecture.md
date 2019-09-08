@@ -17,33 +17,48 @@ todo: arch picture
 - Modules, profiles, repositories and distribution management declaration.
 - System properties used by PAX on mvn pax:provision or mvn pax:run.
 
-`/poms` (cz.zcu.kiv.crce.crce-reactor.build:shared-plugin-settings)
+`/pom` (cz.zcu.kiv.crce:crce-parent)
+
+ - Parent module for sub-projects
+
+
+`/build` (cz.zcu.kiv.crce:shared-plugin-settings)
 
 - Shared projects setting for modules (sub-projects).
 - Plugin management.
 - Dependency management.
 
-`/poms/compiled` (cz.zcu.kiv.crce.crce-reactor.build:compiled-bundle-settings)
+
+`/build/compiled` (cz.zcu.kiv.crce:compiled-bundle-settings)
 
 - Build settings for bundles compiled from sources.
 
-`/poms/wrappers` (cz.zcu.kiv.crce.crce-reactor.build:wrapper-bundle-settings)
+
+`/build/wrappers` (cz.zcu.kiv.crce:wrapper-bundle-settings)
 
 - Build settings for bundles created by wrapping non-OSGi library.
 
-`/provision` (cz.zcu.kiv.crce.crce-reactor.build:provision)
 
-- Additional dependencies which will be provided to running OSGi container launched by mvn pax:provision or mvn pax:run.
+`/core/...` 
+ 
+- Core modules 
+- Basic CRCE functionality
 
-`/crce-...` (cz.zcu.kiv.crce:crce-...)
 
-- Sub-projects for regular modules.
-- Compiled bundles if its parent is /poms/compiled.
-- Wrapped 3rd party libraries if its parent is /pom/wrappers.
+`/modules/...`
 
-`/crce-target` (cz.zcu.kiv.crce:crce-target, not on picture)
+- Plugins for CRCE
+- Additional functionality
 
-- Creates bundled stand-alone distribution package with application.
+
+`/third-party/...`
+
+- OSGi bundle wrappers for third party libraries
+
+
+`/deploy` (cz.zcu.kiv.crce:provision-reactor)
+ 
+- Module used for deploying the application
 
 ## Maven scopes
 
