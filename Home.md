@@ -6,7 +6,7 @@ The old wiki is at [Assembla.com project page](https://app.assembla.com/spaces/c
 
 ## The Architecture of CRCE
 
-TODO [CRCE Architecture](Architecture) page
+Application architecture is described in separate [CRCE Architecture](Architecture) page (work still in progress).
 
 ## CRCE Modules
 
