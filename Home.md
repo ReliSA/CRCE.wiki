@@ -4,6 +4,17 @@ Component Repository with Compatibility Evaluation is a research project by the 
 
 The old wiki is at [Assembla.com project page](https://app.assembla.com/spaces/crce/wiki).
 
+## Using CRCE
+
+The [default source Readme](https://github.com/ReliSA/CRCE/tree/dev#crce---component-repository-supporting-compatibility-evaluation) describes how to build and run the thing.
+
+Given that the meta-data of indexed resources can be rather complex, the Web UI should be understood as only a "general preview" on the resources.  Details are better studied via the REST API.  Typical workflow:
+
+# find resource in Web UI, via Repository > Store
+# select the resource, open the Detail
+# copy the Properties > Id UUID string
+# paste it after the [REST resource metadata endpoint](http://localhost:8080/rest/v2/metadata/)
+
 ## The Architecture of CRCE
 
 Application architecture is described in separate [CRCE Architecture](Architecture) page (work still in progress).
