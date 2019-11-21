@@ -10,10 +10,10 @@ The [default source Readme](https://github.com/ReliSA/CRCE/tree/dev#crce---compo
 
 Given that the meta-data of indexed resources can be rather complex, the Web UI should be understood as only a "general preview" on the resources.  Details are better studied via the REST API.  Typical workflow:
 
-# find resource in Web UI, via Repository > Store
-# select the resource, open the Detail
-# copy the Properties > Id UUID string
-# paste it after the [REST resource metadata endpoint](http://localhost:8080/rest/v2/metadata/)
+1. find resource in Web UI, via Repository > Store
+2. select the resource, open the Detail
+3. copy the Properties > Id UUID string
+4. paste it after the [REST resource metadata endpoint](http://localhost:8080/rest/v2/metadata/)
 
 ## The Architecture of CRCE
 
