@@ -1,4 +1,4 @@
-# Process of indexing and storing new resource
+# Process of indexing new resource
 
 One of main process in CRCE is indexing newly uploaded resource. This is what is happening inside CRCE after uploading new resource:
 
