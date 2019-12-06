@@ -6,3 +6,4 @@ To create good, maintainable and understandful API in CRCE it has to be build by
 * Create API so it would be self explain
 * Document API's methods and attributes
 * Let API do one thing properly rather than many things badly - it should be easy to explain its functionality
+* API should minimize exposing informations about implementation
