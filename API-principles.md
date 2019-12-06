@@ -1,0 +1,8 @@
+# CRCE API creation principles
+
+To create good, maintainable and understandful API in CRCE it has to be build by these principles:
+* Always build API against interface so it could be used as OSGi bundle and other implementations could be provided
+* Whenever it is possible, use design patterns if some pattern is suitable for given problem (for example creating CRCE metadata in [`MetadataFactory`](https://github.com/ReliSA/CRCE/blob/dev/core/crce-metadata-api/src/main/java/cz/zcu/kiv/crce/metadata/MetadataFactory.java) - factory design pattern)
+* Create API so it would be self explain
+* Document API's methods and attributes
+* Let API do one thing properly rather than many things badly - it should be easy to explain its functionality
