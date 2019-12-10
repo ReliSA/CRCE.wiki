@@ -1,4 +1,5 @@
 # Project structure
+This page is based on [old assembla wiki page](https://app.assembla.com/spaces/crce/wiki/Project_structure).
 
 ![Project structure diagram](https://i.imgur.com/xbNTq4V.png)
 
