@@ -3,6 +3,7 @@
    * [API principles](https://github.com/ReliSA/CRCE/wiki/API-principles)
    * [Main filter chain](https://github.com/ReliSA/CRCE/wiki/Main-filter-chain)
    * [Persistent data formats and REST formats](https://github.com/ReliSA/CRCE/wiki/Persistent-data-formats-and-REST-formats)
+   * [Project structure, Maven scopes](https://github.com/ReliSA/CRCE/wiki/Project-structure,-Maven-scopes)
 * [Component collection](https://github.com/ReliSA/CRCE/wiki/Component-collection)
 * [REST impl indexer](https://github.com/ReliSA/CRCE/wiki/REST-impl-indexer)
 * [WebUI v2 (Vaadin)](https://github.com/ReliSA/CRCE/wiki/WebUI-v2-(Vaadin))
