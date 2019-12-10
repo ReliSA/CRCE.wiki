@@ -1,7 +1,7 @@
 # WIP:Metadata API
 
 CRCE metadata API represents basic objects which are used and maintained inside of CRCE. Relations between those artefacts can be seen on this diagram:
-![Metadata API diagram](https://i.imgur.com/xixoTIy.png)
+<a href="https://i.imgur.com/xixoTIy.png">![Metadata API diagram](https://i.imgur.com/xixoTIy.png)</a>
 
 All objects marked with label _Entity_ extend `Entity` interface. 
 `Property`, `Capability`, `Requirement` and `Resource` also implement `EqualityComparable` interface which enables deeper comparation.
