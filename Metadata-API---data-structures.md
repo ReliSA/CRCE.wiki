@@ -1,5 +1,4 @@
-# WIP:Metadata API
-
+# Metadata API - data structures
 CRCE metadata API represents basic objects which are used and maintained inside of CRCE. Relations between those artefacts can be seen on this diagram:
 <a href="https://github.com/ReliSA/CRCE/blob/sar-2019/arch/metadata.png">![Metadata API diagram](https://raw.githubusercontent.com/ReliSA/CRCE/sar-2019/arch/metadata.png)</a>
 
