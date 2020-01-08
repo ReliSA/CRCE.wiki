@@ -18,3 +18,5 @@ Module [`crce-import-indexer`](https://github.com/ReliSA/CRCE/tree/sar-2019/modu
 
 # How to create new CRCE indexer
 Every steps are identical as if new plugin is created except step 5. Main class of new indexer has to extend [`AbstractResourceIndexer`](https://github.com/ReliSA/CRCE/blob/sar-2019/core/crce-metadata-indexer-api/src/main/java/cz/zcu/kiv/crce/metadata/indexer/AbstractResourceIndexer.java) class. This class has to override methods of [`AbstractResourceIndexer`](https://github.com/ReliSA/CRCE/blob/sar-2019/core/crce-metadata-indexer-api/src/main/java/cz/zcu/kiv/crce/metadata/indexer/AbstractResourceIndexer.java) as shown in [`example indexer`](https://github.com/ReliSA/CRCE/blob/sar-2019/modules/crce-import-indexer/src/main/java/cz/zcu/kiv/crce/example/indexer/internal/ImportIndexer.java).
+
+For more informations how exactly is indexer called see [Main filter chain](https://github.com/ReliSA/CRCE/wiki/Main-filter-chain) page.
