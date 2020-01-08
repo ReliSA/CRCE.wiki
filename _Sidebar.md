@@ -3,7 +3,7 @@
    * [API principles](https://github.com/ReliSA/CRCE/wiki/API-principles)
    * [How to create CRCE plugin or indexer](https://github.com/ReliSA/CRCE/wiki/How-to-create-CRCE-plugin-or-indexer)
    * [Main filter chain](https://github.com/ReliSA/CRCE/wiki/Main-filter-chain)
-   * [Metadata API](https://github.com/ReliSA/CRCE/wiki/Metadata-API)
+   * [Metadata API - data structures](https://github.com/ReliSA/CRCE/wiki/Metadata-API)
    * [Persistent data formats and REST formats](https://github.com/ReliSA/CRCE/wiki/Persistent-data-formats-and-REST-formats)
    * [Project structure, Maven scopes](https://github.com/ReliSA/CRCE/wiki/Project-structure,-Maven-scopes)
 * [Component collection](https://github.com/ReliSA/CRCE/wiki/Component-collection)
