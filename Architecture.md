@@ -10,5 +10,5 @@ Description of main process which is indexing artifact and storing its metadata 
 
 Description of where are metadata stored and where are they mapped to JSON/XML is on page [Persistent data formats and REST formats](https://github.com/ReliSA/CRCE/wiki/Persistent-data-formats-and-REST-formats).
 
-If you want to write new plugin for CRCE, please see principles for good API on page [API principles](https://github.com/ReliSA/CRCE/wiki/API-principles).
+If you want to write new plugin for CRCE, please see principles for good API on page [API principles](https://github.com/ReliSA/CRCE/wiki/API-principles) and [How to create new CRCE plugin](https://github.com/ReliSA/CRCE/wiki/How-to-create-CRCE-plugin-or-indexer).
 
