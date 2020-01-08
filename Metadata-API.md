@@ -1,7 +1,7 @@
 # WIP:Metadata API
 
 CRCE metadata API represents basic objects which are used and maintained inside of CRCE. Relations between those artefacts can be seen on this diagram:
-<a href="https://i.imgur.com/xixoTIy.png">![Metadata API diagram](https://i.imgur.com/xixoTIy.png)</a>
+<a href="https://github.com/ReliSA/CRCE/blob/sar-2019/arch/metadata.png">![Metadata API diagram](https://raw.githubusercontent.com/ReliSA/CRCE/sar-2019/arch/metadata.png)</a>
 
 All objects marked with label _Entity_ extends [`Entity`](https://github.com/ReliSA/CRCE/blob/dev/core/crce-metadata-api/src/main/java/cz/zcu/kiv/crce/metadata/Entity.java) interface. 
 [`Property`](https://github.com/ReliSA/CRCE/blob/dev/core/crce-metadata-api/src/main/java/cz/zcu/kiv/crce/metadata/Property.java), [`Capability`](https://github.com/ReliSA/CRCE/blob/dev/core/crce-metadata-api/src/main/java/cz/zcu/kiv/crce/metadata/Capability.java), [`Requirement`](https://github.com/ReliSA/CRCE/blob/dev/core/crce-metadata-api/src/main/java/cz/zcu/kiv/crce/metadata/Requirement.java) and [`Resource`](https://github.com/ReliSA/CRCE/blob/dev/core/crce-metadata-api/src/main/java/cz/zcu/kiv/crce/metadata/Resource.java) also implement [`EqualityComparable`](https://github.com/ReliSA/CRCE/blob/dev/core/crce-metadata-api/src/main/java/cz/zcu/kiv/crce/metadata/EqualityComparable.java) interface which enables deeper comparation.
