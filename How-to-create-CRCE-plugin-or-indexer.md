@@ -1,5 +1,7 @@
 # How to create new CRCE plugin
 
+Before creating new plugin, please see [Metadata API](https://github.com/ReliSA/CRCE/wiki/Metadata-API) page to understand what are basic objects that represents artifacts in CRCE.
+
 Module [`crce-import-indexer`](https://github.com/ReliSA/CRCE/tree/sar-2019/modules/crce-import-indexer) was created as example CRCE plugin and indexer. Follow these steps to create CRCE plugin (all links will lead into example plugin implementation or into CRCE core classes):
 
 1. Create new Maven module under Modules in CRCE project.
