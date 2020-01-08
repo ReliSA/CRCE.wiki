@@ -4,7 +4,7 @@ Subpages of this page are documentation of current state of CRCE's architecture.
 
 Current project structure and Maven scopes are desribed in page [Project structure, Maven-scopes](https://github.com/ReliSA/CRCE/wiki/Project-structure,-Maven-scopes).
 
-For CRCE Metadata API please see page [Metadata API](https://github.com/ReliSA/CRCE/wiki/Metadata-API).
+For CRCE Metadata API please see page [Metadata API - data structures](https://github.com/ReliSA/CRCE/wiki/Metadata-API).
 
 Description of main process which is indexing artifact and storing its metadata is described on page [Main filter chain](https://github.com/ReliSA/CRCE/wiki/Main-filter-chain).
 
