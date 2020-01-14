@@ -1,4 +1,10 @@
 # Metadata API - data structures
+
+TODO
+
+* add logical/domain model (updated version of https://ars.els-cdn.com/content/image/1-s2.0-S0167642314002925-gr004.jpg)
+* describe namespaces (from https://app.assembla.com/spaces/crce/wiki/Metadata_API_model)
+
 CRCE metadata API represents basic objects which are used and maintained inside of CRCE. Relations between those artefacts can be seen on this diagram:
 <a href="https://github.com/ReliSA/CRCE/blob/sar-2019/arch/metadata.png">![Metadata API diagram](https://raw.githubusercontent.com/ReliSA/CRCE/sar-2019/arch/metadata.png)</a>
 
