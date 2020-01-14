@@ -2,7 +2,7 @@
 
 Subpages of this page are documentation of current state of CRCE's architecture.
 
-Current project structure and Maven scopes are desribed in page [Project structure, Maven-scopes](https://github.com/ReliSA/CRCE/wiki/Project-structure,-Maven-scopes).
+Current project structure and Maven scopes are desribed in [Project structure, Maven-scopes](https://github.com/ReliSA/CRCE/wiki/Project-structure,-Maven-scopes), and we also have some [notes on technologies](Notes-on-technologies).
 
 For CRCE Metadata API please see page [Metadata API - data structures](https://github.com/ReliSA/CRCE/wiki/Metadata-API).
 
