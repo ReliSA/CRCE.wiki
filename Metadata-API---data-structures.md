@@ -6,7 +6,7 @@ TODO
 * describe namespaces (from https://app.assembla.com/spaces/crce/wiki/Metadata_API_model)
 * list existing defined namespaces (from https://app.assembla.com/spaces/crce/wiki/Metadata_logical_definition_overview)
 
-CRCE metadata API represents basic objects which are used and maintained inside of CRCE. Relations between those artefacts can be seen on this diagram:
+CRCE metadata API represents basic objects which are used and maintained inside of CRCE. Logical relations between those artefacts can be seen on this diagram (for more informations about implementation, please see javadoc which could be generated during build):
 <a href="https://github.com/ReliSA/CRCE/blob/sar-2019/arch/metadata.png">![Metadata API diagram](https://raw.githubusercontent.com/ReliSA/CRCE/sar-2019/arch/metadata.png)</a>
 
 All objects marked with label _Entity_ extends [`Entity`](https://github.com/ReliSA/CRCE/blob/dev/core/crce-metadata-api/src/main/java/cz/zcu/kiv/crce/metadata/Entity.java) interface. 
