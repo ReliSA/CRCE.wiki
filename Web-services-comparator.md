@@ -1,4 +1,4 @@
-todo: intro
+Compares two web services and evaluates their compatibility. The comparison is done on metadata gathered by [Web Services indexer](WS-indexer) and [REST implementation indexer](REST-impl-indexer). Mutual comparison is currently possible only for metadata gathered by one module (cross-comparison is not possible).
 
 # Dependencies and Technologies Used
 
