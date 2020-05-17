@@ -2,7 +2,7 @@ Compares two web services and evaluates their compatibility. The comparison is d
 
 # Dependencies and Technologies Used
 
-No special technologies were used and the modul itself depends only on couple of other CRCE modules, as shown in following figure.
+No special technologies were used and the modul itself depends only on couple of other CRCE modules.
 
 # Build Notes
 
