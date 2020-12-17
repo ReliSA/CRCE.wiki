@@ -6,7 +6,9 @@
    * [Metadata API - data structures](https://github.com/ReliSA/CRCE/wiki/Metadata-API---data-structures)
    * [Project structure, Maven scopes](https://github.com/ReliSA/CRCE/wiki/Project-structure,-Maven-scopes)
    * [REST format](https://github.com/ReliSA/CRCE/wiki/REST-format)
-* [Component collection](https://github.com/ReliSA/CRCE/wiki/Component-collection)
-* [REST impl indexer](https://github.com/ReliSA/CRCE/wiki/REST-impl-indexer)
-* [WebUI v2 (Vaadin)](https://github.com/ReliSA/CRCE/wiki/WebUI-v2-(Vaadin))
-* [WS indexer](https://github.com/ReliSA/CRCE/wiki/WS-indexer)
+* [Data structures](https://github.com/ReliSA/CRCE/wiki/Data-structures-and-formats)
+  * [Component collection](https://github.com/ReliSA/CRCE/wiki/Component-collection)
+* Module documentation 
+  * [REST impl indexer](https://github.com/ReliSA/CRCE/wiki/REST-impl-indexer)
+  * [WebUI v2 (Vaadin)](https://github.com/ReliSA/CRCE/wiki/WebUI-v2-(Vaadin))
+  * [WS indexer](https://github.com/ReliSA/CRCE/wiki/WS-indexer)
